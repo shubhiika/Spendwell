@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#E3A68F"
+backgroundColor = "#2A0A12"
+secondaryBackgroundColor = "#4A1220"
+textColor = "#F6DCD3"
+font = "sans serif"
+
+[server]
+enableXsrfProtection = true
