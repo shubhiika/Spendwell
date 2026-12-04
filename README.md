@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SpendWell
 
 An AI-powered personal finance tracker. Python + Streamlit + Pandas + Plotly + SQLite, with an optional LLM assistant.
@@ -56,3 +57,7 @@ Create `transactions`, `budgets`, `goals`, `bank_links` tables mirroring `core/d
 
 ## Layout
 `app.py` UI · `core/db.py` storage · `core/analytics.py` finance maths · `core/importer.py` CSV parser · `core/categorize.py` rules · `core/ai.py` assistant · `core/banks.py` bank consent layer · `core/payments.py` UPI links · `core/security.py` PIN + encryption · `core/theme.py` palette/CSS · `tests/`
+=======
+# Spendwell
+A personal Finance Tracking Platform
+>>>>>>> 04488c6bfac190d1fbf81b24794f117f2cb77875
